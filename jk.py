@@ -1,0 +1,4 @@
+a = [1,3,2]
+b=[]
+b.append(a[:])
+print(b)
