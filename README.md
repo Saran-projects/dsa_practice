@@ -1,1 +1,1 @@
-this is dsa practice codes 
+this is dsa practice codes   nx n
